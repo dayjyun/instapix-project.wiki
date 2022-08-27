@@ -246,7 +246,7 @@ Returns the details of a post specified by its id.
 * Require Authentication: True
 * Request
   * Method: GET
-  * URL: '/api/post/<post_id>'
+  * URL: '/api/posts/<post_id>'
   * Body: none
 
 * Successful Response
@@ -255,7 +255,7 @@ Returns the details of a post specified by its id.
     * Content-Type: application/json
   * Body:
 
- ```json
+    ```json
     {
       "Posts":
         {
@@ -300,7 +300,7 @@ Creates and returns a new Post
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: '/api/post'
+  * URL: '/api/posts'
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -424,7 +424,7 @@ Deletes an existing post.
 * Require proper authorization: Post must belong to the current user
 * Request
   * Method: DELETE
-  * URL: 'posts/<post_id>'
+  * URL: '/posts/<post_id>'
   * Body: none
 
 * Successful Response
@@ -461,7 +461,7 @@ Create and return a new Comment for a Post specified by id.
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: 'post/<post_id>/comment'
+  * URL: '/posts/<post_id>/comment'
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -757,10 +757,10 @@ Gets all the followers for the user
         {  
           "user_id": 1,
           "follower_id": 1,
-         Users: {
+          "Users": {
 	        "id": 1,
-	        "username: 'skimby',
-        }
+	        "username": "skimby"
+           }
         }
       ]
     }
@@ -788,10 +788,10 @@ Gets all accounts the user is following
         {
           "user_id": 1,
           "follower_id": 1,
-          Users: {
+          "Users": {
 	        "id": 1,
-	        "username: 'skimby'
-        }
+	        "username": "skimby"
+           }
         }
       ]
     }
@@ -884,5 +884,4 @@ Delete a follow
       "statusCode": 404
     }
     ```
-
 
