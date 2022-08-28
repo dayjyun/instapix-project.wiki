@@ -1,6 +1,6 @@
 # DB Schema
 
-![Schema](https://instagram-clone-files.s3.us-west-1.amazonaws.com/Instagram2.png)
+![Schema](https://instagram-clone-files.s3.us-west-1.amazonaws.com/Instagram-v3.png)
 
 ## `Users`
 | Column Name    | Data Type | Details               |
