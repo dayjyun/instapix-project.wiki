@@ -11,6 +11,7 @@ GET `/` - Home page/following feed.
 * PUT `/me/edit` - Update user details
 
 ## Post (Images)
+* GET `/posts` - Feed page displaying followings' posts
 * GET `/posts/<post_id>` - Detail page for a user's post.
 * GET `/posts/<post_id>/edit` - Get the post edit-form.
 * PUT `/posts/<post_id>` - Update a post.
