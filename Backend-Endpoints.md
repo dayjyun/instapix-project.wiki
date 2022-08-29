@@ -660,13 +660,6 @@ Like (Create) and return a post from a post specified by id.
   * URL: 'posts/<post_id>/likes'
   * Body: none
 
-    ```json
-        {
-          "user_id": 1,
-          "post_id": 1
-        }
-    ```
-
 * Successful Response
   * Status Code: 200
   * Headers:
@@ -884,4 +877,33 @@ Delete a follow
       "statusCode": 404
     }
     ```
+## Get all hashtags ***
 
+Gets all hashtags
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: '/api/hashtags'
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Following": [
+        {
+          "user_id": 1,
+          "follower_id": 1,
+          "Users": {
+	        "id": 1,
+	        "hashtag_value": "tbh"
+           }
+        }
+      ]
+    }
+    ```
