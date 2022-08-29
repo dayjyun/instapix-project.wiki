@@ -10,6 +10,7 @@ GET `/` - Home page/following feed.
 * GET `/me` - Get my details
 * GET `/me/edit` - Display user edit form
 * PUT `/me/edit` - Update user details
+* POST `/me/posts` - Get my posts
 * GET `/me/following` - Get users I am following
 * GET `/me/followers` - Get users following me
 
