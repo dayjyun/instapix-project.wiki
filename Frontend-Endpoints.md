@@ -6,9 +6,12 @@ GET `/` - Home page/following feed.
 * POST `/login` - Login user.
 * GET `/signup` - Display sign-up form.
 * POST `/signup` - Sign-up.
-* GET `/users/<user_id>` - User profile.
+* GET `/users/<user_id>` - User profile
+* GET `/me` - Get my details
 * GET `/me/edit` - Display user edit form
 * PUT `/me/edit` - Update user details
+* GET `/me/following` - Get users I am following
+* GET `/me/followers` - Get users following me
 
 ## Post (Images)
 * GET `/posts` - Feed page displaying followings' posts
