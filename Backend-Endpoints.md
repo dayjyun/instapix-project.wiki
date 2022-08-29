@@ -907,3 +907,31 @@ Gets all hashtags
       ]
     }
     ```
+
+## Get all hashtags of a post***
+
+Gets all hashtags of a post 
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: '/api/posts/<post_id>/hashtags'
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Hashtags": [
+          {
+          "id": 1,
+          "hashtag_value": '#tbt"
+          }
+      ]
+    }
+    ```
+
