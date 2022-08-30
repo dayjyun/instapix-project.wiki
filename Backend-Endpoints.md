@@ -244,6 +244,80 @@ Returns all posts
     }
     ```
 
+## Get all Comments on a Post
+
+Returns all comments on a specific post by id
+
+* Require Authentication: True
+* Request
+  * Method: GET
+  * URL: '/api/posts/<int:post_id>/comments'
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Comments":[
+        {
+          "id": 1,
+          "user_id": 1,
+          "post_id": 4,
+          "body": "That was so cool man",
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36"
+          "user": {
+               "id": 1,
+               "username": "bobbie",
+               "email": "bobbie@gmail.com",
+               "first_name": "bobbie",
+               "last_name": "brown",
+               "profile_image": "This url",
+               "bio": "About bobbie",
+          }
+        }
+    }
+    ```
+
+## Get details of a Comment by id
+
+Returns a single comment by id
+
+* Require Authentication: True
+* Request
+  * Method: GET
+  * URL: '/api/comments/<int:comment_id>'
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "id": 1,
+      "user_id": 1,
+      "post_id": 4,
+      "body": "That was so cool man",
+      "createdAt": "2021-11-19 20:39:36",
+      "updatedAt": "2021-11-19 20:39:36"
+      "user": {
+          "id": 1,
+          "username": "bobbie",
+          "email": "bobbie@gmail.com",
+          "first_name": "bobbie",
+          "last_name": "brown",
+          "profile_image": "This url",
+          "bio": "About bobbie",
+      }
+    }
+    ```
 
 ## Get details of a Post from an id
 
