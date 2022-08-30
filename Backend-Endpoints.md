@@ -232,9 +232,15 @@ Returns all posts
         }
       ],
       "Likes" : [
-		    "user_id" : 1
-			"post_id" : 1 
-			]
+          {
+	    "user_id" : 1,
+	    "post_id" : 1 
+           }
+	],
+      "Comments" : [
+                     "user_id": 1,
+                     "caption" 1
+                  ],
     }
     ```
 
