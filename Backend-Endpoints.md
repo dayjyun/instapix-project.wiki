@@ -236,10 +236,10 @@ Returns all posts
 	    "user_id" : 1,
 	    "post_id" : 1 
            }
-	],
+        	],
       "Comments" : [
                      "user_id": 1,
-                     "caption" 1
+                     "caption": 1
                   ],
     }
     ```
