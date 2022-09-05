@@ -58,15 +58,16 @@ Returns the information about the current user that is logged in.
 
     ```json
     {
-  * "bio": "This is about me",
-  * "email": "demo@aa.io",
-  * "first_name": "Demo",
-  * "id": 1,
-  * "last_name": "Lition",
-  * "num_followers": 3,
-  * "num_following": 3,
-  * "num_posts": 2,
-  * "posts": [
+  * bio: "This is about me",
+  * email: "demo@aa.io",
+  * first_name: "Demo",
+  * id: 1,
+  * last_name: "Lition",
+  * num_followers: 3,
+  * num_following: 3,
+  * num_posts: 2,
+  * posts: [
+
     }
     ```
 
