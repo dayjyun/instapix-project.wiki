@@ -129,7 +129,7 @@ As a logged in user I want to end my session by logging out using a log out butt
 
 ## Hashtags
 ### Add hashtags
-*As a logged in user I want to be able to add hashtags to my posts.
+* As a logged in user I want to be able to add hashtags to my posts.
   * When I'm am creating a caption or updating the caption for my post at `/posts/<id>`
     * I can click add text with the `#` symbol in front of the text.
       * So there can be a theme amongst all users whom use related content
