@@ -42,46 +42,46 @@ As a logged in user I want to end my session by logging out using a log out butt
 
 ## Posts
 ### Create Posts
-* As a logged in user I want to be able to upload image files.
+* As a logged in user I want to be able to upload image files from the nav bar.
   * When I'm on any page:
     * I can submit a form that includes a link to upload an image and write a caption.
     * I can preview my post before submitting, and confirm the content before I upload it to the website.
       * So I can share a post along with a caption to my feed
 ### Viewing Posts
 * As a logged in user I want to be able to view the most recent posts from the users I follow, sorted by most recent posts uploaded.
-  * When I'm on the `/` page:
+  * When I'm on the main page, `/`:
     * I can view the recent posts of users I follow.
       * So that I can view and interact with the posts of users I follow. 
 * As a logged in user I want to be able to view a specific post and its respective likes and comments.
-    * When I'm on the `/posts` page:
+    * When I'm on the main page, `/`:
       * I can view the content of the post as well as its associated likes and comments.
       * So that I can read and interact with other users, and add my own thoughts in the comments.
 ### Updating Posts
 * As a logged in user, I want to be able to edit my post by clicking an Edit button anywhere that post appears.
-  * When I'm on the `/posts`, `/posts/<id>`, or `/users/<id>/posts` pages:
+  * When I'm on the main page, `/`, or my profile page, `/users/<id>`:
     * I can click the "Edit" button to submit any changes to post's caption.
       * So that I can fix or update the post's caption.
 ### Deleting Posts
 * As a logged in user, I want to be able to delete my posts by clicking a Delete button anywhere that post appears.
-  * When I'm on the `/posts`, `/posts/<id>`, or `/users/<id>/posts` pages:
+  * When I'm on the main page, `/`, or my profile page `/users/<id>:
     * I can click the "Delete" button to permanently delete a post I have uploaded.
       *  I can remove a post if I no longer desire displaying that post on my profile.
 
 ## Comments
 ### Create Comments
 * As a logged in user I want to be able to post new comments on posts.
-  * When I'm on the `/posts/<id>` page:
+  * When I have the post desired selected:
     * I can submit a form that will upload my comment.
     * I can preview my post and confirm its content before submitting the content to website.
-      * So that I can interact with a post.
+      * Allows me to interact with the post and users.
 ### Viewing Comments
 * As a logged in user I want to be able to view a post's comments.
-    * When I'm on the `/posts/<id>` page:
+  * When I have the post desired selected:
       * I can view a post's comments.
       * So that I can read and interact with other users' comments and add my own thoughts if desired.
 ### Updating Comments
 * As a logged in user I want to be able to edit my comments by clicking an Edit button associated with the content anywhere that the content appears.
-  * When I'm on the `/posts/<id>` page:
+  * When I select a post with my comment displayed:
     * I can click the "Edit" button to make changes to the comment I submitted.
       * In order to fix or update any comments I submit.
 ### Deleting Comments
@@ -93,36 +93,36 @@ As a logged in user I want to end my session by logging out using a log out butt
 ## Likes
 ### Create Likes
 * As a logged in user I want to be able to like a post.
-  * When I'm on the `/posts/<id>` or `/users/<id>` page:
+  * When I have the post desired selected:
     * I can click a "Like" button to add a like to a post.
       * So that I can commend my interest on that post.
 ### View Likes 
 * As a logged in user I want to be able to view all the users who have liked the post
 ### Deleting Likes
 * As a logged in user I want to be able to unlike a post.
-  * When I'm on the `/posts/<id>` page:
+  * When I have the post desired selected:
     * I can re-click the "Like" button to remove the like I previously posted.
       * In case I no longer desire to like the post or if it was clicked on by mistake.
 
 ## Following
 ### Create Follows
 * As a logged in user I want to be able to follow another user.
-  * When I'm on the `/posts/<id>` or `/users/<id>` page:
+  * When I'm on the user's page at `/users/<id>`:
     * I can click a "Follow" button to subscribe to a user.
       * In order for that user's content to show up on my personal feed.
 ### View Followers
 * As a logged in user I want to be able to view a user's followers.
-  * When I'm on the `/users/<id>` or `/users/<id>/followers` page:
-    * I can click a button to view the user's followers.
+  * When I'm on the user's page, `/users/<id>`:
+    * I can click a button to view the user's followers list.
       * So that I can view other users that share the same interests.
 ### View Following
 * As a logged in user I want to be able to view a user's following.
-  * When I'm on the `/users/<id>` or `/users/<id>/following` page:
-    * I can click a button to view the user's following pages.
+  * When I'm on the user's page, `/users/<id>`:
+    * I can click a button to view the user's following list.
       * So that I can view the interests of the user of who they follow.
 ### Delete Follows
 * As a logged in user I want to be able to unfollow a user I follow.
-  * When I'm on the `/users/<id>` or `/posts/<id>` page:
+  * When I'm on the user's page, `/users/<id>`:
     * I can click a button to unfollow the post's original poster.
       * So that I can opt out of viewing their content on my personal feed.
 
