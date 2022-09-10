@@ -42,18 +42,18 @@ As a logged in user I want to end my session by logging out using a log out butt
 
 ## Posts
 ### Create Posts
-* As a logged in user I want to be able to upload image files from the nav bar.
-  * When I'm on any page:
+* As a logged in user I want to be able to upload image files.
+  * When I'm on any page I can click a button on the nav bar to upload an image:
     * I can submit a form that includes a link to upload an image and write a caption.
-    * I can preview my post before submitting, and confirm the content before I upload it to the website.
+    * I can preview my post before submitting to confirm the content before I upload it to the website.
       * So I can share a post along with a caption to my feed
 ### Viewing Posts
 * As a logged in user I want to be able to view the most recent posts from the users I follow, sorted by most recent posts uploaded.
   * When I'm on the main page, `/`:
-    * I can view the recent posts of users I follow.
+    * I can view the recent posts from users I follow.
       * So that I can view and interact with the posts of users I follow. 
 * As a logged in user I want to be able to view a specific post and its respective likes and comments.
-    * When I'm on the main page, `/`:
+    * When I'm on the main page, `/`, or the explore page, `/explore`:
       * I can view the content of the post as well as its associated likes and comments.
       * So that I can read and interact with other users, and add my own thoughts in the comments.
 ### Updating Posts
@@ -63,7 +63,7 @@ As a logged in user I want to end my session by logging out using a log out butt
       * So that I can fix or update the post's caption.
 ### Deleting Posts
 * As a logged in user, I want to be able to delete my posts by clicking a Delete button anywhere that post appears.
-  * When I'm on the main page, `/`, or my profile page `/users/<id>:
+  * When I have the post desired selected:
     * I can click the "Delete" button to permanently delete a post I have uploaded.
       *  I can remove a post if I no longer desire displaying that post on my profile.
 
