@@ -7,20 +7,17 @@ GET `/` - Home page/following feed.
 * GET `/signup` - Display sign-up form.
 * POST `/signup` - Sign-up.
 * GET `/users/<user_id>` - User profile
-* GET `/me` - Get my details
-* GET `/me/edit` - Display user edit form
-* PUT `/me/edit` - Update user details
-* POST `/me/posts` - Get my posts
-* GET `/me/following` - Get users I am following
-* GET `/me/followers` - Get users following me
 
-## Post (Images)
+## Posts
 * GET `/posts` - Feed page displaying followings' posts
 * GET `/posts/<post_id>` - Get post detail for a user's post.
 * GET `/posts/<post_id>/edit` - Get the post edit-form.
 * PUT `/posts/<post_id>` - Update a post.
 * POST `/posts` - Create a post.
 * DELETE `/posts/<post_id>` - Delete a post.
+
+## Explore
+* GET `/explore` - Get all the posts in the database.
 
 ## Comments
 * GET `/posts/<post_id>/comments` - Get all the comments of a post by post_id.
