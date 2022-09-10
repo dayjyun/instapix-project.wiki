@@ -17,7 +17,7 @@ As an unregistered user, I want to be able to sign up for the website via a sign
 As a registered user I want to be able to log in to the website via a log-in form.
 
 * When I'm on the `/login` page:
-  * I would like to be able to enter my username or email, and password on a form.
+  * I would like to be able to enter my email, and password on a form.
     * I would like the website to log me in upon successful completion of the log-in form.
     * So that I can seamlessly access the website and all its functionality
   * When invalid data is entered on the log-in form:
@@ -43,18 +43,17 @@ As a logged in user I want to end my session by logging out using a log out butt
 ## Posts
 ### Create Posts
 * As a logged in user I want to be able to upload image files.
-  * When I'm on the `/posts` page:
-    * I can submit a form that includes a link to an image and its content.
+  * When I'm on any page:
+    * I can submit a form that includes a link to upload an image and write a caption.
     * I can preview my post before submitting, and confirm the content before I upload it to the website.
       * So I can share a post along with a caption to my feed
 ### Viewing Posts
 * As a logged in user I want to be able to view the most recent posts from the users I follow, sorted by most recent posts uploaded.
-  * When I'm on the `/` or `/posts/you` or `/posts/following`:
-    * I can switch between the main feed and the feed of the users I follow.
-    * I can view the recent posts on the website.
+  * When I'm on the `/` page:
+    * I can view the recent posts of users I follow.
       * So that I can view and interact with the posts of users I follow. 
 * As a logged in user I want to be able to view a specific post and its respective likes and comments.
-    * When I'm on the `/posts/<id>` page:
+    * When I'm on the `/posts` page:
       * I can view the content of the post as well as its associated likes and comments.
       * So that I can read and interact with other users, and add my own thoughts in the comments.
 ### Updating Posts
@@ -71,23 +70,23 @@ As a logged in user I want to end my session by logging out using a log out butt
 ## Comments
 ### Create Comments
 * As a logged in user I want to be able to post new comments on posts.
-  * When I'm on the `/users/<id>` or `/posts/<id>` page:
+  * When I'm on the `/posts/<id>` page:
     * I can submit a form that will upload my comment.
     * I can preview my post and confirm its content before submitting the content to website.
       * So that I can interact with a post.
 ### Viewing Comments
 * As a logged in user I want to be able to view a post's comments.
-    * When I'm on the `/posts/<id>/` or `/posts/<id>` page:
+    * When I'm on the `/posts/<id>` page:
       * I can view a post's comments.
       * So that I can read and interact with other users' comments and add my own thoughts if desired.
 ### Updating Comments
 * As a logged in user I want to be able to edit my comments by clicking an Edit button associated with the content anywhere that the content appears.
-  * When I'm on the `/posts/<id>` or `/users/<id>` page:
+  * When I'm on the `/posts/<id>` page:
     * I can click the "Edit" button to make changes to the comment I submitted.
       * In order to fix or update any comments I submit.
 ### Deleting Comments
-* As a logged in user I want to be able to delete my comments by clicking a Delete button anywhere that the content appears.
-  * When I'm on the `/posts/<id>` or `/users/<id>` pages:
+* As a logged in user I want to be able to delete my comments by clicking the menu button "..." anywhere that the content appears.
+  * When I select a post with my comment displayed:
     * I can click the "Delete" button to permanently delete a comment I have posted.
       * I can easily remove a comment if I no longer desire to have it posted on a post.
 
@@ -101,7 +100,7 @@ As a logged in user I want to end my session by logging out using a log out butt
 * As a logged in user I want to be able to view all the users who have liked the post
 ### Deleting Likes
 * As a logged in user I want to be able to unlike a post.
-  * When I'm on the `/posts/<id>` or `/posts/<id>` page:
+  * When I'm on the `/posts/<id>` page:
     * I can re-click the "Like" button to remove the like I previously posted.
       * In case I no longer desire to like the post or if it was clicked on by mistake.
 
