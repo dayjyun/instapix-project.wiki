@@ -49,16 +49,16 @@ As a logged in user I want to end my session by logging out using a log out butt
       * So I can share a post along with a caption to my feed
 ### Viewing Posts
 * As a logged in user I want to be able to view the most recent posts from the users I follow, sorted by most recent posts uploaded.
-  * When I'm on the main page, `/`:
+  * When I'm on the main page `/`:
     * I can view the recent posts from users I follow.
       * So that I can view and interact with the posts of users I follow. 
 * As a logged in user I want to be able to view a specific post and its respective likes and comments.
-    * When I'm on the main page, `/`, or the explore page, `/explore`:
+    * When I'm on the main page `/`, or the explore page `/explore`:
       * I can view the content of the post as well as its associated likes and comments.
       * So that I can read and interact with other users, and add my own thoughts in the comments.
 ### Updating Posts
 * As a logged in user, I want to be able to edit my post by clicking an Edit button anywhere that post appears.
-  * When I'm on the main page, `/`, or my profile page, `/users/<id>`:
+  * When I'm on the main page `/`, or my profile page `/users/<id>`:
     * I can click the "Edit" button to submit any changes to post's caption.
       * So that I can fix or update the post's caption.
 ### Deleting Posts
@@ -70,37 +70,37 @@ As a logged in user I want to end my session by logging out using a log out butt
 ## Comments
 ### Create Comments
 * As a logged in user I want to be able to post new comments on posts.
-  * When I have the post desired selected:
-    * I can submit a form that will upload my comment.
+  * When I'm on the main page `/`, a profile page `/users/<id>`, or the explore page `/explore`:
+    * I can submit a form that will upload my comment to a post.
     * I can preview my post and confirm its content before submitting the content to website.
       * Allows me to interact with the post and users.
 ### Viewing Comments
 * As a logged in user I want to be able to view a post's comments.
-  * When I have the post desired selected:
-      * I can view a post's comments.
+  * When I'm on the main page `/`, a profile page `/users/<id>`, or the explore page `/explore`:
+      * I can view a post's comments by clicking on the image.
       * So that I can read and interact with other users' comments and add my own thoughts if desired.
 ### Updating Comments
 * As a logged in user I want to be able to edit my comments by clicking an Edit button associated with the content anywhere that the content appears.
-  * When I select a post with my comment displayed:
+  * When I'm on the main page `/`, a profile page `/users/<id>`, or the explore page `/explore`:
     * I can click the "Edit" button to make changes to the comment I submitted.
       * In order to fix or update any comments I submit.
 ### Deleting Comments
 * As a logged in user I want to be able to delete my comments by clicking the menu button "..." anywhere that the content appears.
-  * When I select a post with my comment displayed:
+  * When I'm on the main page `/`, a profile page `/users/<id>`, or the explore page `/explore`:
     * I can click the "Delete" button to permanently delete a comment I have posted.
       * I can easily remove a comment if I no longer desire to have it posted on a post.
 
 ## Likes
 ### Create Likes
 * As a logged in user I want to be able to like a post.
-  * When I have the post desired selected:
+  * When I'm on the main page `/`, a profile page `/users/<id>`, or the explore page `/explore`:
     * I can click a "Like" button to add a like to a post.
       * So that I can commend my interest on that post.
 ### View Likes 
 * As a logged in user I want to be able to view all the users who have liked the post
 ### Deleting Likes
 * As a logged in user I want to be able to unlike a post.
-  * When I have the post desired selected:
+  * When I'm on the main page `/`, a profile page `/users/<id>`, or the explore page `/explore`:
     * I can re-click the "Like" button to remove the like I previously posted.
       * In case I no longer desire to like the post or if it was clicked on by mistake.
 
