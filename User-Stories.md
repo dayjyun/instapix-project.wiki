@@ -52,8 +52,8 @@ As a logged in user I want to end my session by logging out using a log out butt
   * When I'm on the main page `/`:
     * I can view the recent posts from users I follow.
       * So that I can view and interact with the posts of users I follow. 
-* As a logged in user I want to be able to view a specific post and its respective likes and comments.
-    * When I'm on the main page `/`, or the explore page `/explore`:
+* As a logged in user I want to be able to view posts shared across the database along with its respective likes and comments.
+    * When I'm on the explore page `/explore`:
       * I can view the content of the post as well as its associated likes and comments.
       * So that I can read and interact with other users, and add my own thoughts in the comments.
 ### Updating Posts
