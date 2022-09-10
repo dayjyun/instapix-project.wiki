@@ -129,8 +129,8 @@ As a logged in user I want to end my session by logging out using a log out butt
 ## Search
 ### Search Bar
 * As a logged in user I want to be able to look up users in the database.
-  * When I click on the search bar and begin typing text, 
-    * The search bar will display users by their username that matches the keystroke entered.
+  * When I click on the search bar and begin typing text.
+    * The search bar will display users by their username that matches the initial keystrokes entered.
       * So I can easily look up other users to view and interact with their profile page.
 
 ## Hashtags
