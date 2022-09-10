@@ -40,49 +40,49 @@ As a logged in user I want to end my session by logging out using a log out butt
   * I can log out of my account and be redirected to the website's homepage.
   * So that I can end my session.
 
-## Images
-### Create Images
+## Posts
+### Create Posts
 * As a logged in user I want to be able to upload image files.
   * When I'm on the `/posts` page:
     * I can submit a form that includes a link to an image and its content.
     * I can preview my post before submitting, and confirm the content before I upload it to the website.
-      * So I can share an image along with a caption to my feed
-### Viewing Images
-* As a logged in user I want to be able to view the most recent images from the users I follow, sorted by most recent posts uploaded.
+      * So I can share a post along with a caption to my feed
+### Viewing Posts
+* As a logged in user I want to be able to view the most recent posts from the users I follow, sorted by most recent posts uploaded.
   * When I'm on the `/` or `/posts/you` or `/posts/following`:
     * I can switch between the main feed and the feed of the users I follow.
     * I can view the recent posts on the website.
       * So that I can view and interact with the posts of users I follow. 
-* As a logged in user I want to be able to view a specific image and its respective likes and comments.
-    * When I'm on the `/images/<id>` page:
-      * I can view the content of the image as well as its associated likes and comments.
+* As a logged in user I want to be able to view a specific post and its respective likes and comments.
+    * When I'm on the `/posts/<id>` page:
+      * I can view the content of the post as well as its associated likes and comments.
       * So that I can read and interact with other users, and add my own thoughts in the comments.
-### Updating Images
-* As a logged in user, I want to be able to edit my post by clicking an Edit button anywhere that image appears.
+### Updating Posts
+* As a logged in user, I want to be able to edit my post by clicking an Edit button anywhere that post appears.
   * When I'm on the `/posts`, `/posts/<id>`, or `/users/<id>/posts` pages:
     * I can click the "Edit" button to submit any changes to post's caption.
       * So that I can fix or update the post's caption.
-### Deleting Images
-* As a logged in user, I want to be able to delete my posts by clicking a Delete button anywhere that image appears.
+### Deleting Posts
+* As a logged in user, I want to be able to delete my posts by clicking a Delete button anywhere that post appears.
   * When I'm on the `/posts`, `/posts/<id>`, or `/users/<id>/posts` pages:
-    * I can click the "Delete" button to permanently delete an image I have posted.
+    * I can click the "Delete" button to permanently delete a post I have uploaded.
       *  I can remove a post if I no longer desire displaying that post on my profile.
 
 ## Comments
 ### Create Comments
-* As a logged in user I want to be able to post new comments on images.
+* As a logged in user I want to be able to post new comments on posts.
   * When I'm on the `/users/<id>` or `/posts/<id>` page:
     * I can submit a form that will upload my comment.
     * I can preview my post and confirm its content before submitting the content to website.
       * So that I can interact with a post.
 ### Viewing Comments
-* As a logged in user I want to be able to view an image's comments.
+* As a logged in user I want to be able to view a post's comments.
     * When I'm on the `/posts/<id>/` or `/posts/<id>` page:
-      * I can view a image's comments.
+      * I can view a post's comments.
       * So that I can read and interact with other users' comments and add my own thoughts if desired.
 ### Updating Comments
 * As a logged in user I want to be able to edit my comments by clicking an Edit button associated with the content anywhere that the content appears.
-  * When I'm on the `/images/<id>` or `/users/<id>` page:
+  * When I'm on the `/posts/<id>` or `/users/<id>` page:
     * I can click the "Edit" button to make changes to the comment I submitted.
       * In order to fix or update any comments I submit.
 ### Deleting Comments
@@ -93,9 +93,9 @@ As a logged in user I want to end my session by logging out using a log out butt
 
 ## Likes
 ### Create Likes
-* As a logged in user I want to be able to like an image.
+* As a logged in user I want to be able to like a post.
   * When I'm on the `/posts/<id>` or `/users/<id>` page:
-    * I can click a "Like" button to add a like to an image.
+    * I can click a "Like" button to add a like to a post.
       * So that I can commend my interest on that post.
 ### View Likes 
 * As a logged in user I want to be able to view all the users who have liked the post
@@ -124,7 +124,7 @@ As a logged in user I want to end my session by logging out using a log out butt
 ### Delete Follows
 * As a logged in user I want to be able to unfollow a user I follow.
   * When I'm on the `/users/<id>` or `/posts/<id>` page:
-    * I can click a button to unfollow the image's original poster.
+    * I can click a button to unfollow the post's original poster.
       * So that I can opt out of viewing their content on my personal feed.
 
 ## Hashtags
