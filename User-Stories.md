@@ -126,6 +126,13 @@ As a logged in user I want to end my session by logging out using a log out butt
     * I can click a button to unfollow the post's original poster.
       * So that I can opt out of viewing their content on my personal feed.
 
+## Search
+### Search Bar
+* As a logged in user I want to be able to look up users in the database.
+  * When I click on the search bar and begin typing text, 
+    * The search bar will display users by their username that matches the keystroke entered.
+      * So I can easily look up other users to view and interact with their profile page.
+
 ## Hashtags
 ### Add Hashtags
 * As a logged in user I want to be able to add hashtags to my posts.
