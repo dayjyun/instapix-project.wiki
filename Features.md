@@ -46,3 +46,4 @@
 ## Hashtags (User must be logged in)
 * Users can enter hashtags on posts
 * Users can enter hashtags on comments
+* Users can remove hashtags
