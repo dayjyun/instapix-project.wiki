@@ -5,32 +5,37 @@
 * Comments
 
 ## Session
-* User can sign-up
-* User can log-in
-* User can log-out
-* User can log in as a **Demo-User**
+* Users can sign-up
+* Users can log-in
+* Users can log-out
+* Users can log in as a **Demo-User**
 
 ## Feed (User must be logged in)
-* User can see their feed (recent photos from people they follow)
+* Users can see their feed (posts from people they follow)
 
 ## Post **CRUD Feature** (User must be logged in) 
-* User can create a post (upload an image)
-* User can see posts they created
-* User can delete posts they created
-* User can edit posts they created (caption)
-* User can see other users created posts
+* Users can create a post (upload an image)
+* Users can see posts they created
+* Users can delete posts they created
+* Users can edit posts they created (caption)
+* Users can see posts other users created
 
 ## Comments **CRUD Feature** (User must be logged in) 
-* User can comment on other users posts and their own posts
-* User can see the comments on an individual post
-* User can edit their comment
-* User can delete their comment
+* Users can comment on other users posts and their own posts
+* Users can see the comments on an individual post
+* Users can edit their comments
+* Users can delete their comments
 
 ## Likes (User must be logged in)
-* User can see the number of likes on a specific post
-* User can like other users posts and their own posts
-* User can unlike other users posts and their own posts
+* Users can see the number of likes on a specific post
+* Users can see the users that like a specific post
+* Users can like other users posts and their own posts
+* Users can unlike other users posts and their own posts
 
 ## Follow (User must be logged in)
-* User can follow other users
-* User can unfollow users they follow
+* Users can follow other users
+* Users can unfollow users they follow
+* Users can see users whom they follow
+* Users can see users following them
+* Users can see who other users are following
+* Users can see who is following a specific user
