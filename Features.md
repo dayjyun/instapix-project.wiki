@@ -13,14 +13,14 @@
 ## Feed (User must be logged in)
 * Users can see their feed (posts from people they follow)
 
-## Post **CRUD Feature** (User must be logged in) 
+## Post **Full CRUD Feature** (User must be logged in) 
 * Users can create a post (upload an image)
 * Users can see posts they created
 * Users can delete posts they created
 * Users can edit posts they created (caption)
 * Users can see posts other users created
 
-## Comments **CRUD Feature** (User must be logged in) 
+## Comments **Full CRUD Feature** (User must be logged in) 
 * Users can comment on other users posts and their own posts
 * Users can see the comments on an individual post
 * Users can edit their comments
@@ -39,3 +39,10 @@
 * Users can see users following them
 * Users can see who other users are following
 * Users can see who is following a specific user
+
+## Search (User must be logged in)
+* Users can search other users
+
+## Hashtags (User must be logged in)
+* Users can enter hashtags on posts
+* Users can enter hashtags on comments
