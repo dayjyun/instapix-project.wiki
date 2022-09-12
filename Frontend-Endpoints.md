@@ -3,13 +3,14 @@ GET `/` - Home page/following feed.
 
 ## Users
 * GET `/login` - Display user login form.
+* GET `/logout` - Logs put currently signed-in user.
 * POST `/login` - Login user.
 * GET `/signup` - Display sign-up form.
 * POST `/signup` - Sign-up.
 * GET `/users/<user_id>` - User profile
 
 ## Posts
-* GET `/posts` - Feed page displaying followings' posts
+* GET `/posts/explore` - Displays the explore page, all posts in random order.
 * GET `/posts/<post_id>` - Get post detail for a user's post.
 * GET `/posts/<post_id>/edit` - Get the post edit-form.
 * PUT `/posts/<post_id>` - Update a post.
