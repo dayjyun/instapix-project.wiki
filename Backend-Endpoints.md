@@ -47,7 +47,7 @@ Returns the information about the current user that is logged in.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: '/users/me'
+  * URL: '/api/users/me'
   * Body: none
 
 * Successful Response
@@ -57,7 +57,7 @@ Returns the information about the current user that is logged in.
   * Body:
 
     ```json
-    {
+   {
   "bio": "This is about me",
   "email": "demo@aa.io",
   "first_name": "Demo",
@@ -66,7 +66,19 @@ Returns the information about the current user that is logged in.
   "num_followers": 3,
   "num_following": 3,
   "num_posts": 2,
-  "posts": [    }
+   },
+   "Posts": [
+	   {
+	  "caption": "my first instapix post! #tbh",
+      "created_at": "Mon, 12 Sep 2022 20:01:11 GMT",
+      "id": 1,
+      "num_comments": 1,
+      "num_likes": 1,
+      "post_url": "",
+      "updated_at": "Mon, 12 Sep 2022 20:01:11 GMT",
+      "user_id": 1
+    },
+   ] 
     ```
 
 ## Log In a User
@@ -77,7 +89,7 @@ information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: '/users/login'
+  * URL: '/api/auth/login'
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -101,7 +113,13 @@ information.
       "firstName": "John",
       "lastName": "Smith",
       "email": "john.smith@gmail.com",
-      "token": ""
+      "token": "",
+      "username": "johnSmith",
+      "num_followers": 1,
+      "num_following": 1,
+      "num_posts": 1,
+      "profile_image": ""
+      "posts": []
     }
     ```
 
@@ -143,7 +161,7 @@ user's information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: '/users/signUp'
+  * URL: '/api/auth/signup'
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -152,8 +170,10 @@ user's information.
     {
       "firstName": "John",
       "lastName": "Smith",
+      "username": "johnSmith",
       "email": "john.smith@gmail.com",
-      "password": "secret password"
+      "password": "secret password",
+      "profile_image": "",
     }
     ```
 
@@ -168,7 +188,9 @@ user's information.
       "id": 1,
       "firstName": "John",
       "lastName": "Smith",
+      "username": "johnSmith",
       "email": "john.smith@gmail.com",
+      "profile_image": "",
       "token": ""
     }
     ```
@@ -231,22 +253,94 @@ Returns all posts
           "user_id": 1,
           "caption": "123 Disney Lane",
           "image_url": "San Francisco",
+          "num_likes": 1,
+          "num_comments": 1,
+          "post_url": "",
           "createdAt": "2021-11-19 20:39:36",
           "updatedAt": "2021-11-19 20:39:36"
-        }
-      ],
+        },
+        "User": [
+	        {
+		     "id": 1,
+	        "profile_image": "",
+	        "username": "johnSmith"
+		     }
+		   ],
       "Likes" : [
           {
-	    "user_id" : 1,
-	    "post_id" : 1 
+		    "user_id" : 1,
+		    "post_id" : 1 
            }
-        	],
+        ],
       "Comments" : [
-                     "user_id": 1,
-                     "caption": 1
-                  ],
+	      {
+	           "user_id": 1,
+	           "caption": 1
+          }
+       ],
     }
     ```
+
+## Get Post by Id
+
+Returns post based on post ID.
+
+* Require Authentication: True
+* Request
+  * Method: GET
+  * URL: '/api/posts/<post_id>'
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Posts":[
+        {
+          "id": 1,
+          "user_id": 1,
+          "caption": "123 Disney Lane",
+          "image_url": "San Francisco",
+          "num_likes": 1,
+          "num_comments": 1,
+          "post_url": "",
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36"
+        },
+        "User": [
+	        {
+		     "id": 1,
+	        "profile_image": "",
+	        "username": "johnSmith"
+		     }
+		   ],
+      "Likes" : [
+          {
+		    "user_id" : 1,
+		    "post_id" : 1 
+           }
+        ],
+      "Comments" : [
+	      {
+	           "user_id": 1,
+	           "caption": 1
+          }
+       ],
+    }
+    ```
+-   Error response: Couldn't find a post with the specified id
+    -   Status Code: 404
+    -   Headers:
+        -   Content-Type: application/json
+    -   Body:
+        {
+          "message": "Post couldn't be found",
+          "statusCode": 404
+        }
 
 ## Get all Comments on a Post
 
@@ -291,17 +385,17 @@ Returns all comments on a specific post by id
 
 Returns a single comment by id
 
-* Require Authentication: True
-* Request
-  * Method: GET
-  * URL: '/api/comments/<int:comment_id>'
-  * Body: none
+ * Require Authentication: True
+ * Request
+ * Method: GET
+ * URL: '/api/comments/<int:comment_id>'
+ * Body: none
 
-* Successful Response
-  * Status Code: 200
-  * Headers:
+ * Successful Response
+ * Status Code: 200
+ * Headers:
     * Content-Type: application/json
-  * Body:
+ * Body:
 
     ```json
     {
@@ -319,10 +413,61 @@ Returns a single comment by id
           "last_name": "brown",
           "profile_image": "This url",
           "bio": "About bobbie",
-      }
+      },
+      "posts", {
+	      "caption": "went to the local cafe for a coffee. Yum! #omg",
+        "created_at": "Mon, 12 Sep 2022 20:01:11 GMT",
+        "id": 2,
+        "num_comments": 3,
+        "num_likes": 3,
+        "post_url": "",
+        "updated_at": "Mon, 12 Sep 2022 20:01:11 GMT",
+        "user_id": 2
+		}
     }
     ```
+## Edit A Comment
+Updates and returns an existing comment.
 
+ * Require Authentication: True
+ * Request
+	 * Method: PUT
+	 * URL: /api/comments/<int:comment_id>
+	 * Headers: 
+		 * Content-Type: application/json
+	* Body:  {
+		 "body": "edit",
+	}
+
+  * Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:  {
+	  "id": 1,
+      "user_id" : 1,
+      "body": "edit",
+      "createdAt": "2021-11-19 20:39:36"
+	}
+-   Error response: Couldn't find a Post with the specified id    
+-   Status Code: 404        
+    -   Headers:
+        -   Content-Type: application/json
+    -   Body:
+		        {
+		          "message": "Post couldn't be found",
+		          "statusCode": 404
+		        }
+-   Error response: Unnauthorized
+-   Status Code: 403        
+    -   Headers:
+        -   Content-Type: application/json
+    -   Body:
+		        {
+		          "message": "Not authorized",
+		          "statusCode": 403
+		        }
+	
 ## Get details of a Post from an id
 
 Returns the details of a post specified by its id.
@@ -508,7 +653,7 @@ Deletes an existing post.
 * Require proper authorization: Post must belong to the current user
 * Request
   * Method: DELETE
-  * URL: '/posts/<post_id>'
+  * URL: '/api/posts/<post_id>'
   * Body: none
 
 * Successful Response
@@ -545,7 +690,7 @@ Create and return a new Comment for a Post specified by id.
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: '/posts/<post_id>/comment'
+  * URL: '/api/posts/<post_id>/comment'
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -602,7 +747,54 @@ Create and return a new Comment for a Post specified by id.
     }
     ```
 
+## Get all Comments on a post
 
+Returns all comments in a post.
+
+* Require Authentication: true
+* Require proper authorization: Comment must belong to the current user
+* Request
+  * Method: GET
+  * URL: '/api/posts/<posts_id>/comments'
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+  "Comments": [
+    {
+      "body": "super cool post!",
+      "createdAt": "Mon, 12 Sep 2022 20:01:11 GMT",
+      "id": 1,
+      "post_id": 1,
+      "updatedAt": "Mon, 12 Sep 2022 20:01:11 GMT",
+      "user": {
+        "bio": "This is about me",
+        "email": "marnie@aa.io",
+        "first_name": "Marnie",
+        "id": 2,
+        "last_name": "Last",
+        "num_followers": 3,
+        "num_following": 2,
+        "num_posts": 4,
+        "posts": [
+          {
+            "caption": "went to the local cafe for a coffee. Yum! #omg",
+            "created_at": "Mon, 12 Sep 2022 20:01:11 GMT",
+            "id": 2,
+            "num_comments": 3,
+            "num_likes": 3,
+            "post_url": "",
+            "updated_at": "Mon, 12 Sep 2022 20:01:11 GMT",
+            "user_id": 2
+          },
+         ]
+        }
+       }
+	  ]
+	}
+    ```
 
 ## Edit a Comment
 
@@ -612,7 +804,7 @@ Update and return an existing comment.
 * Require proper authorization: Comment must belong to the current user
 * Request
   * Method: PUT
-  * URL: '/comments/<comment_id>'
+  * URL: '/api/comments/<comment_id>'
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -677,7 +869,7 @@ Delete an existing comment.
 * Require proper authorization: Comment must belong to the current user
 * Request
   * Method: DELETE
-  * URL: '/comments/<comment_id>'
+  * URL: '/api/comments/<comment_id>'
   * Body: none
 
 * Successful Response
@@ -705,6 +897,33 @@ Delete an existing comment.
       "statusCode": 404
     }
     ```
+   
+## Get all Likes 
+
+Return all the likes of a post
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: '/api/likes'
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Likes": [
+        {
+          "id": 1,
+          "user_id": 1,
+          "post_id": 1
+        }
+      ]
+    }
+    ```
 
 ## Get all Likes of a Post by Post id
 
@@ -712,7 +931,7 @@ Return all the likes of a post
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: '/posts/<post_id>/likes'
+  * URL: '/api/posts/<post_id>/likes'
   * Body: none
 
 * Successful Response
@@ -741,7 +960,7 @@ Like (Create) and return a post from a post specified by id.
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: 'posts/<post_id>/likes'
+  * URL: '/api/posts/<post_id>/likes'
   * Body: none
 
 * Successful Response
@@ -752,11 +971,13 @@ Like (Create) and return a post from a post specified by id.
 
     ```json
     {
-      "id": 1,
-      "user_id": 2,
-      "post_id": 1,
-      "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-19 20:39:36"
+      "Likes": [
+        {
+          "id": 1,
+          "user_id": 1,
+          "post_id": 1
+        }
+      ]
     }
     ```
 
@@ -782,7 +1003,7 @@ Delete an existing like
 * Require proper authorization: Like must belong to the current 'Like' on the post
 * Request
   * Method: DELETE
-  * URL: '/posts/:<post_id>'
+  * URL: '/api/posts/:<post_id>'
   * Body: none
 
 * Successful Response
@@ -797,7 +1018,20 @@ Delete an existing like
       "statusCode": 200
     }
     ```
-
+-   Error Response: Body validation error
+    -   Status Code: 404
+        
+    -   Headers:
+        
+        -   Content-Type: application/json
+    -   Body:
+        
+        {
+	          "message": "Validation Error",
+	          "statusCode": 404,
+	          "errors": {
+	          "message": "Like doesn't exist",
+        }
 * Error response: Couldn't find a Post with the specified id
   * Status Code: 404
   * Headers:
@@ -819,7 +1053,7 @@ Gets all the followers for the user
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: '/users/<user_id>'/followers
+  * URL: '/api/follows/users/<user_id>'/followers
   * Body: none
 
 * Successful Response
@@ -850,7 +1084,7 @@ Gets all accounts the user is following
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: '/users/<user_id>/following'
+  * URL: '/api/follows/users/<user_id>/followId'
   * Body: none
 
 * Successful Response
@@ -885,7 +1119,7 @@ Follow (POST) a user by user id.
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: 'users/<user_id>/followers'
+  * URL: '/api/follows/users/<user_id>/post'
   * Body: none
 
     ```json
@@ -933,7 +1167,7 @@ Delete a follow
 * Require proper authorization: User must already be following the other user
 * Request
   * Method: DELETE
-  * URL: '/users/<user_id>/followers'
+  * URL: '/api/follows/users/<user_id>/delete'
   * Body: none
 
 * Successful Response
@@ -992,7 +1226,7 @@ Gets all hashtags
     }
     ```
 
-## Get all hashtags of a post***
+## Get all hashtags of a post
 
 Gets all hashtags of a post 
 
@@ -1019,3 +1253,31 @@ Gets all hashtags of a post
     }
     ```
 
+## Create a hashtag
+
+Create a hashtag for a post
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: '/api/posts/<post_id>/hashtags/new'
+  * Body: {
+		"hashtag": "tbh",
+	}
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Hashtags": [
+          {
+          "id": 1,
+          "hashtag_value": '#tbt"
+          }
+      ]
+    }
+    `
